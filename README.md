@@ -48,6 +48,6 @@ Currently: **CompTIA A+ Core 2** (exam January 8, 2027) and **CS50P** (continuin
 
 ## 📍 Contact
 
-Belo Horizonte, MG — open to Belo Horizonte or remote.
+Belo Horizonte, MG — open to BH or remote.
 
 [LinkedIn](https://linkedin.com/in/fquintino75) · [Email](mailto:fquintino@gmail.com) · [YouTube](https://www.youtube.com/@fquintino)
